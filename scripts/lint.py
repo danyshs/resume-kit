@@ -31,9 +31,8 @@ from common import Finding, InputError
 common.require(["strictyaml", "yamllint", "pypdf"])
 import evidence  # noqa: E402  (imports below sit after the package guard on purpose)
 import resume_parse as rp  # noqa: E402
-from pypdf import PdfReader  # noqa: E402
-
 import rules  # noqa: E402
+from pypdf import PdfReader  # noqa: E402
 
 YM = tuple[int, int]
 DATED_KINDS = ("experience", "education", "research", "projects", "other")  # every dated section

@@ -30,7 +30,6 @@ from common import Finding, InputError
 
 common.require(["strictyaml", "yamllint", "pypdf"])
 import resume_parse as rp  # noqa: E402  (imports below sit after the package guard on purpose)
-
 import rules  # noqa: E402
 
 SCHEMAS = rules.PLUGIN / "data" / "schemas"

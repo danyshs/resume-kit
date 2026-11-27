@@ -26,7 +26,6 @@ from common import Finding, InputError
 
 common.require(["strictyaml", "yamllint", "pypdf"])
 import resume_parse as rp  # noqa: E402  (imports below sit after the package guard on purpose)
-
 import rules  # noqa: E402
 
 DEDUCT_POINTS = {"blocker": 20, "major": 5, "nit": 1, "none": 0}  # design doc, Fuzzy scoring

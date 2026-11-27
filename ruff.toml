@@ -1,0 +1,6 @@
+# any finding fails; ruff has no warning level to downgrade to.
+line-length = 100
+target-version = "py39"  # the same settings the scripts passed under in agent-kit
+
+[lint]
+select = ["E", "F", "I", "B", "UP"]
